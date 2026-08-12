@@ -32,8 +32,8 @@ jobs:
 
       - name: Deploy to QA
         run: |
-          echo "Deploying application to QA..."
-          echo "QA deployment completed"
+           echo "DEV deployment failed"
+           exit 1
 
 
   deploy-prod:
